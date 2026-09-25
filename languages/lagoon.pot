@@ -1,0 +1,697 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lagoon 1.0.0\n"
+"Report-Msgid-Bugs-To: https://colorlib.com/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Colorlib\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-25T15:37:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: lagoon\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Lagoon"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/lagoon/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A block theme for freight forwarders, logistics and transport companies. Road, sea and air services on a navy band, a tabbed freight quote request and an ask-about-a-shipment form that need no plugin, counters over a dotted world map, client testimonials, a blog and a contact page with a map — eight colour palettes, five type pairings, visitor dark mode and WooCommerce support. Full site editing throughout."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
+
+#: functions.php:71
+msgid "Kicker"
+msgstr ""
+
+#: functions.php:74
+msgid "Box"
+msgstr ""
+
+#: functions.php:77
+msgid "Dark"
+msgstr ""
+
+#: functions.php:78
+msgid "Light"
+msgstr ""
+
+#: functions.php:81
+msgid "Accent bar"
+msgstr ""
+
+#: functions.php:84
+msgid "Plain icons"
+msgstr ""
+
+#: functions.php:132
+msgid "Previous testimonial"
+msgstr ""
+
+#: functions.php:133
+msgid "Next testimonial"
+msgstr ""
+
+#: functions.php:134
+msgid "Client testimonials"
+msgstr ""
+
+#: functions.php:135
+msgid "Quote and shipment questions"
+msgstr ""
+
+#: functions.php:149
+msgid "Lagoon: sections"
+msgstr ""
+
+#: functions.php:150
+msgid "Full-width sections for building pages."
+msgstr ""
+
+#: functions.php:153
+msgid "Lagoon: pages"
+msgstr ""
+
+#: functions.php:154
+msgid "Complete page layouts."
+msgstr ""
+
+#: inc/enquiry.php:55
+msgid "Your name"
+msgstr ""
+
+#: inc/enquiry.php:61
+msgid "Email address"
+msgstr ""
+
+#: inc/enquiry.php:70
+msgid "Service"
+msgstr ""
+
+#: inc/enquiry.php:76
+msgid "Collect from (town, country)"
+msgstr ""
+
+#: inc/enquiry.php:81
+msgid "Deliver to (town, country)"
+msgstr ""
+
+#: inc/enquiry.php:86
+msgid "Ready to collect on"
+msgstr ""
+
+#: inc/enquiry.php:92
+msgid "Weight and volume"
+msgstr ""
+
+#: inc/enquiry.php:95
+msgid "e.g. 12 pallets, 8,400 kg"
+msgstr ""
+
+#: inc/enquiry.php:98
+msgid "Phone number"
+msgstr ""
+
+#: inc/enquiry.php:105
+msgid "Company"
+msgstr ""
+
+#: inc/enquiry.php:112
+msgid "Cargo description: the goods, how they are packed, the temperature they need"
+msgstr ""
+
+#: inc/enquiry.php:121
+msgid "Booking or shipment reference"
+msgstr ""
+
+#: inc/enquiry.php:126
+msgid "Your question"
+msgstr ""
+
+#: inc/enquiry.php:133
+msgid "Message"
+msgstr ""
+
+#: inc/enquiry.php:140
+msgid "Subject"
+msgstr ""
+
+#: inc/enquiry.php:175
+msgid "Road freight: full load"
+msgstr ""
+
+#: inc/enquiry.php:176
+msgid "Road freight: part load"
+msgstr ""
+
+#: inc/enquiry.php:177
+msgid "Sea freight: full container"
+msgstr ""
+
+#: inc/enquiry.php:178
+msgid "Sea freight: shared container"
+msgstr ""
+
+#: inc/enquiry.php:179
+msgid "Air freight"
+msgstr ""
+
+#: inc/enquiry.php:180
+msgid "Cold-store warehousing"
+msgstr ""
+
+#: inc/enquiry.php:181
+msgid "Rail and intermodal"
+msgstr ""
+
+#: inc/enquiry.php:182
+msgid "Customs clearance only"
+msgstr ""
+
+#: inc/enquiry.php:183
+msgid "Not sure yet"
+msgstr ""
+
+#: inc/enquiry.php:303
+msgid "Request a quote"
+msgstr ""
+
+#: inc/enquiry.php:304
+msgid "Send question"
+msgstr ""
+
+#: inc/enquiry.php:305
+msgid "Send message"
+msgstr ""
+
+#: inc/enquiry.php:306
+msgid "Subscribe"
+msgstr ""
+
+#: inc/enquiry.php:332
+msgid "Leave this field empty"
+msgstr ""
+
+#: inc/enquiry.php:389
+msgid "Thank you — your request is with our planners. A written price will follow by email; nothing is booked until you confirm it."
+msgstr ""
+
+#: inc/enquiry.php:390
+msgid "Thank you — your question is with our operations desk, and we will reply by email."
+msgstr ""
+
+#: inc/enquiry.php:391
+msgid "Thank you — your message is with us. We will reply by email shortly."
+msgstr ""
+
+#: inc/enquiry.php:392
+msgid "Thank you — you are on the list for the next newsletter."
+msgstr ""
+
+#: inc/enquiry.php:397
+msgid "Please check the form: every field marked * needs an answer."
+msgstr ""
+
+#: inc/enquiry.php:398
+msgid "That email address does not look right."
+msgstr ""
+
+#: inc/enquiry.php:399
+msgid "Sorry, that could not be sent. Please call or email us instead."
+msgstr ""
+
+#: inc/enquiry.php:400
+msgid "That form had been open a while and expired. Please send it again."
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:544
+#, php-format
+msgid "[%s] Freight quote request"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:546
+#, php-format
+msgid "[%s] Question about a shipment"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:548
+#, php-format
+msgid "[%s] Website message"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:550
+#, php-format
+msgid "[%s] Newsletter sign-up"
+msgstr ""
+
+#: inc/front-page-setup.php:33
+msgid "Home"
+msgstr ""
+
+#: inc/front-page-setup.php:38
+msgid "About"
+msgstr ""
+
+#: inc/front-page-setup.php:43
+msgid "Services"
+msgstr ""
+
+#: inc/front-page-setup.php:48
+msgid "Blog"
+msgstr ""
+
+#: inc/front-page-setup.php:53
+msgid "Contact"
+msgstr ""
+
+#: inc/front-page-setup.php:311
+msgid "Primary"
+msgstr ""
+
+#: inc/scheme.php:97
+#: inc/scheme.php:130
+msgid "Switch to dark mode"
+msgstr ""
+
+#: inc/scheme.php:98
+msgid "Switch to light mode"
+msgstr ""
+
+#. translators: 1: the update host, 2: the list of values sent, 3: filter name.
+#: inc/updates.php:198
+#, php-format
+msgid "Lagoon checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Primary deep"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Brand"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Accent deep"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "On dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-lagoon.json
+#: styles/colors/colors-2-harbour.json
+#: styles/colors/colors-3-tanker.json
+#: styles/colors/colors-4-cargo.json
+#: styles/colors/colors-5-customs.json
+#: styles/colors/colors-6-plum.json
+#: styles/colors/colors-7-night-port.json
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Color name"
+msgid "Brand on dark"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Roboto Condensed"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Archivo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "20"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "30"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "40"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "50"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "60"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "70"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "80"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Glow"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without banner"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post without sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: styles/colors/colors-1-lagoon.json
+msgctxt "Style variation name"
+msgid "Lagoon"
+msgstr ""
+
+#: styles/colors/colors-2-harbour.json
+msgctxt "Style variation name"
+msgid "Harbour"
+msgstr ""
+
+#: styles/colors/colors-3-tanker.json
+msgctxt "Style variation name"
+msgid "Tanker"
+msgstr ""
+
+#: styles/colors/colors-4-cargo.json
+msgctxt "Style variation name"
+msgid "Cargo"
+msgstr ""
+
+#: styles/colors/colors-5-customs.json
+msgctxt "Style variation name"
+msgid "Customs"
+msgstr ""
+
+#: styles/colors/colors-6-plum.json
+msgctxt "Style variation name"
+msgid "Plum"
+msgstr ""
+
+#: styles/colors/colors-7-night-port.json
+msgctxt "Style variation name"
+msgid "Night port"
+msgstr ""
+
+#: styles/colors/colors-8-deep-sea.json
+msgctxt "Style variation name"
+msgid "Deep sea"
+msgstr ""
+
+#: styles/typography/type-1-roboto-condensed.json
+msgctxt "Style variation name"
+msgid "Roboto Condensed throughout"
+msgstr ""
+
+#: styles/typography/type-2-archivo-roboto-condensed.json
+msgctxt "Style variation name"
+msgid "Archivo headings, Roboto Condensed text"
+msgstr ""
+
+#: styles/typography/type-3-roboto-condensed-archivo.json
+msgctxt "Style variation name"
+msgid "Roboto Condensed headings, Archivo text"
+msgstr ""
+
+#: styles/typography/type-4-roboto-condensed-system.json
+msgctxt "Style variation name"
+msgid "Roboto Condensed headings, system text"
+msgstr ""
+
+#: styles/typography/type-5-system.json
+msgctxt "Style variation name"
+msgid "System fonts"
+msgstr ""

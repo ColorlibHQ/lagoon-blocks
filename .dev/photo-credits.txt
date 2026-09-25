@@ -1,0 +1,18 @@
+# Every photograph in the theme (assets/images/) and the demo (.dev/demo/media/).
+# Pexels id | photographer | photo page | used as
+16680653|kublizz|https://www.pexels.com/photo/silhouettes-of-container-cranes-against-the-red-sky-at-dusk-16680653/|assets/images/hero.webp (hero and page banners)
+93398|500photos.com|https://www.pexels.com/photo/white-dump-truck-near-pine-tress-during-daytime-93398/|assets/images/service-road.webp
+262353|Pixabay|https://www.pexels.com/photo/boat-in-body-of-water-262353/|assets/images/service-sea.webp
+32509735|Ramaz Bluashvili|https://www.pexels.com/photo/interior-view-of-an-empty-cargo-plane-32509735/|assets/images/service-air.webp
+5775099|Handi Boyz LLC|https://www.pexels.com/photo/stacks-of-cardboard-boxes-5775099/|assets/images/service-warehouse.webp
+13545908|Soly Moses|https://www.pexels.com/photo/railroad-tracks-at-sunset-13545908/|assets/images/service-rail.webp
+6169871|Tima Miroshnichenko|https://www.pexels.com/photo/person-writing-on-a-paper-on-top-of-a-steering-wheel-6169871/|assets/images/service-customs.webp
+37148308|Vincent Santamaria|https://www.pexels.com/photo/portrait-of-a-business-professional-in-suit-37148308/|assets/images/client-1.webp
+30468665|Augusto Carneiro Junior|https://www.pexels.com/photo/professional-headshot-of-a-young-businesswoman-30468665/|assets/images/client-2.webp
+12311567|Joseph Eulo|https://www.pexels.com/photo/portrait-of-a-smiling-man-with-a-mustache-12311567/|assets/images/client-3.webp
+8360517|Daniil Ustinov|https://www.pexels.com/photo/freight-trucks-on-road-8360517/|.dev/demo/media/post-fog-trucks.jpg
+4487361|Tiger Lily|https://www.pexels.com/photo/warehouse-workers-carrying-boxes-4487361/|.dev/demo/media/post-warehouse-team.jpg
+6170088|Tima Miroshnichenko|https://www.pexels.com/photo/female-employee-holding-a-clipboard-6170088/|.dev/demo/media/post-clipboard.jpg
+30858911|Jiri Ikonomidis|https://www.pexels.com/photo/freight-train-yard-with-multiple-tracks-and-cars-30858911/|.dev/demo/media/post-rail-yard.jpg
+5025668|Artem Podrez|https://www.pexels.com/photo/man-looking-at-a-clipboard-5025668/|.dev/demo/media/post-delivery.jpg
+4483862|Tiger Lily|https://www.pexels.com/photo/workers-in-warehouse-4483862/|.dev/demo/media/post-warehouse-aisle.jpg

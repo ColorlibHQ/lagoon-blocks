@@ -1,0 +1,86 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Night port",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Base",
+					"slug": "base",
+					"color": "#121219"
+				},
+				{
+					"name": "Surface",
+					"slug": "surface",
+					"color": "#1b1b24"
+				},
+				{
+					"name": "Contrast",
+					"slug": "contrast",
+					"color": "#f1f1f5"
+				},
+				{
+					"name": "Muted",
+					"slug": "muted",
+					"color": "#a9a9b8"
+				},
+				{
+					"name": "Primary",
+					"slug": "primary",
+					"color": "#ff6b6b"
+				},
+				{
+					"name": "Primary deep",
+					"slug": "primary-deep",
+					"color": "#ff9a9a"
+				},
+				{
+					"name": "Brand",
+					"slug": "brand",
+					"color": "#e72727"
+				},
+				{
+					"name": "Accent",
+					"slug": "accent",
+					"color": "#ff5c5c"
+				},
+				{
+					"name": "Accent deep",
+					"slug": "accent-deep",
+					"color": "#ff5c5c"
+				},
+				{
+					"name": "On accent",
+					"slug": "on-accent",
+					"color": "#121219"
+				},
+				{
+					"name": "Dark",
+					"slug": "dark",
+					"color": "#0a0a0f"
+				},
+				{
+					"name": "Divider",
+					"slug": "divider",
+					"color": "#2c2c38"
+				},
+				{
+					"name": "Overlay",
+					"slug": "overlay",
+					"color": "#ffffff"
+				},
+				{
+					"name": "On dark",
+					"slug": "on-dark",
+					"color": "#b3b3c2"
+				},
+				{
+					"name": "Brand on dark",
+					"slug": "brand-on-dark",
+					"color": "#ff7a7a"
+				}
+			]
+		}
+	}
+}

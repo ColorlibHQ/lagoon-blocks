@@ -1,0 +1,10 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "steps": [
+    { "step": "setSiteOptions", "options": { "blogname": "Lagoon Logistics", "blogdescription": "Chilled and frozen freight by road, sea and air" } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "theme-check" } },
+    { "step": "activateTheme", "themeFolderName": "lagoon" },
+    { "step": "login", "username": "admin", "password": "password" }
+  ]
+}

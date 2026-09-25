@@ -1,0 +1,184 @@
+{
+ "slug": "lagoon",
+ "name": "Lagoon",
+ "tint": "#f9f9ff",
+ "accent": "#c41c1c",
+ "download": "https://updates.colorlib.com/download/theme/lagoon.zip",
+ "demo": "https://colorlibhub.com/lagoon-blocks/",
+ "elementor_demo": "https://colorlibhub.com/lagoon/",
+ "elementor_repo": "https://github.com/ColorlibHQ/lagoon",
+ "hero": {
+  "heading": "A logistics theme for forwarders and transport firms",
+  "text": "Lagoon is a free block theme for freight forwarders, hauliers and logistics companies. A port hero toned in your brand colour, road, sea and air services on a navy band, a tabbed freight quote form and an ask-about-a-shipment form that need no plugin, counters over a world map, testimonials and a blog — with eight colour palettes and full site editing throughout.",
+  "image": "lagoon-block-theme-home.jpg"
+ },
+ "versions": {
+  "heading": "Two versions of Lagoon",
+  "lede": "The same design, built two ways. Both are free.",
+  "block": {
+   "kicker": "Recommended for new sites",
+   "title": "Block theme",
+   "text": "This download. Everything is edited in WordPress’s own Site Editor, with no plugins: the sections are patterns, with eight colour palettes, a dark mode and the freight quote form built in."
+  },
+  "elementor": {
+   "kicker": "For sites built with Elementor",
+   "title": "Elementor edition",
+   "text": "The same design built for Elementor, with its own widgets bundled inside the theme; its forms take a Contact Form 7 shortcode. It needs the free Elementor plugin. The source is free on GitHub."
+  }
+ },
+ "blocks": [
+  {
+   "type": "section",
+   "heading": "A freight quote form, and no fake tracking",
+   "text": "The template’s tabbed card straddles the navy band: one tab asks for the service, origin, destination, cargo, weight and volume, ready date and contact details; the other lets a customer send a booking reference and a question to a person, instead of pretending to track a shipment. Both need no plugin and go to your inbox or, through one filter, your CRM.",
+   "image": "lagoon-block-theme-quote-form.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "Road, sea and air on the navy band",
+   "text": "Service cards with a photograph and a bordered box that turns white on hover. The home page shows three; the Services page shows all six — road, sea, air, cold-store warehousing, rail and customs.",
+   "image": "lagoon-block-theme-services.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "Counters over a dotted world map",
+   "text": "The sectors you carry for in the template’s ruled grid, and four figures with line icons that count up the first time they scroll into view. Type a new number and the count follows it.",
+   "image": "lagoon-block-theme-numbers.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "Testimonials in the red box",
+   "text": "Client quotes with a portrait, a name and a role, one at a time in the template’s red box with arrows beneath; a finger or a trackpad moves them too.",
+   "image": "lagoon-block-theme-testimonials.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "Eight palettes, the photograph included",
+   "text": "Lagoon, the template’s own red and navy, then Harbour, Tanker, Cargo, Customs and Plum, and two dark palettes, Night port and Deep sea. The hero photograph is toned in each palette’s brand colour, and every palette is measured against WCAG AA before the theme is built, in light mode and in dark.",
+   "image": "lagoon-block-theme-colour-palettes.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "Dark mode the visitor controls",
+   "text": "The switch in the header is the visitor’s, separate from the palette you chose. It follows the reader’s system setting until they decide for themselves.",
+   "image": "lagoon-block-theme-dark-mode.jpg"
+  },
+  {
+   "type": "features",
+   "heading": "What you get"
+  },
+  {
+   "type": "section",
+   "heading": "It has a blog, too",
+   "text": "Transit notes, cut-off dates and case studies, with a red date badge on each photograph. Archives, single posts with an author box, categories, tags, search and a 404 are all designed, with a sidebar of search, categories, recent posts, tags and the newsletter.",
+   "image": "lagoon-block-theme-blog.jpg"
+  },
+  {
+   "type": "section",
+   "heading": "A contact page with a map",
+   "text": "An OpenStreetMap embed across the width, then the message form beside the address, phone and email, each with its icon. Change the map by pasting a new address into its block.",
+   "image": "lagoon-block-theme-contact.jpg"
+  },
+  {
+   "type": "faqs",
+   "heading": "Questions"
+  }
+ ],
+ "features": [
+  {
+   "heading": "A site on the first click",
+   "icon": "fa fa-home",
+   "text": "Activate Lagoon on a new site and it builds five pages — Home, About, Services, Blog and Contact — with a menu to match. Every word on them is ordinary, editable content."
+  },
+  {
+   "heading": "A freight quote form without a plugin",
+   "icon": "fa fa-truck",
+   "text": "Service, origin, destination, cargo, weight and volume, ready date, name, company, email and phone, validated on the server, protected by a nonce and a honeypot, and working with JavaScript turned off."
+  },
+  {
+   "heading": "Questions, not fake tracking",
+   "icon": "fa fa-question-circle",
+   "text": "The second tab sends a booking reference and a question to your operations desk. The theme never shows a tracking status it cannot know."
+  },
+  {
+   "heading": "Counters that count",
+   "icon": "fa fa-tachometer",
+   "text": "Four figures with line icons count up the first time they come into view. Type a new number and the count follows it."
+  },
+  {
+   "heading": "Eight palettes, five type pairings",
+   "icon": "fa fa-paint-brush",
+   "text": "Every palette is measured against WCAG AA before the theme is built, in light mode and in dark, and the hero photograph takes each palette’s colour."
+  },
+  {
+   "heading": "Dark mode",
+   "icon": "fa fa-moon-o",
+   "text": "A switch for the visitor, separate from the palette you chose. It follows the reader’s system setting until they pick for themselves."
+  },
+  {
+   "heading": "Your form plugin, styled",
+   "icon": "fa fa-plug",
+   "text": "Contact Form 7, WPForms, Gravity Forms, Fluent Forms, Forminator and Ninja Forms take on the theme’s colours and spacing."
+  },
+  {
+   "heading": "Motion that stays out of the way",
+   "icon": "fa fa-magic",
+   "text": "Sections rise into view and figures count up. Visitors who ask their system for reduced motion see none of it, and one filter switches it off."
+  },
+  {
+   "heading": "Fonts on your own server",
+   "icon": "fa fa-font",
+   "text": "Roboto Condensed and Archivo ship with the theme, with Latin Extended, so no visitor’s browser is sent to a font service."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do I need a plugin?",
+   "a": "No. The freight quote form, the shipment question form, the contact form, the newsletter sign-up and dark mode are part of the theme, and so are the starter pages. WooCommerce is supported if you add it, and is not required."
+  },
+  {
+   "q": "Where do quote requests and messages go?",
+   "a": "To the site’s admin email address, sent with WordPress’s own <code>wp_mail()</code>. If your host cannot send mail, any SMTP plugin fixes it. To send them somewhere else — a CRM, a transport management system, a webhook — return true from the <code>lagoon_form_handlers</code> filter and Lagoon sends nothing of its own. The services listed in the form come from the <code>lagoon_quote_services</code> filter."
+  },
+  {
+   "q": "Is a quote request a booking?",
+   "a": "No. The form asks for a price, and the thank-you message says a written price will follow by email and that nothing is booked until the customer confirms it. The theme stores nothing and charges nothing."
+  },
+  {
+   "q": "Can customers track their shipments?",
+   "a": "Not through the theme. The template’s “Track Shipment” tab would need live data from a carrier or a transport management system, which a theme does not have, so Lagoon’s second tab is an honest “Ask about a shipment” form: a booking reference and a question, answered by a person. A tracking plugin can replace the tab’s content."
+  },
+  {
+   "q": "Will it overwrite my pages?",
+   "a": "No. The five starter pages are built only on a site that has no pages of its own yet, and only once. Activating Lagoon over an existing site leaves your pages alone."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Eight palettes — Lagoon (the original red and navy), Harbour, Tanker, Cargo, Customs, Plum, and the dark Night port and Deep sea — and five type pairings are one click each in the Site Editor under Styles. Each palette restyles every section, and the hero photograph is toned in its brand colour."
+  },
+  {
+   "q": "Why is the button red a little deeper than the template’s?",
+   "a": "White on the template’s #e72727 is 4.45:1, just under the 4.5:1 that WCAG AA asks for small text such as button labels. Buttons and the red boxes use #d92020 (4.8:1); the original red stays for rules, icons and the triangles in the buttons’ corners."
+  },
+  {
+   "q": "Can I turn dark mode or the animations off?",
+   "a": "Yes. Add <code>add_filter( 'lagoon_enable_dark_mode', '__return_false' );</code> or <code>add_filter( 'lagoon_enable_scroll_animations', '__return_false' );</code> to a child theme or a small plugin. With the animations off, the counters show their figures at once and the testimonials slider and the quote tabs keep working."
+  },
+  {
+   "q": "What is the difference between the two versions?",
+   "a": "The block theme is edited in WordPress’s own Site Editor and needs no plugins. The Elementor edition is the same design built for the Elementor page builder, with its widgets bundled inside the theme; it needs the free Elementor plugin, takes a Contact Form 7 shortcode for its forms, and is available on GitHub. For a new site we recommend the block theme."
+  },
+  {
+   "q": "Is it translation ready?",
+   "a": "Yes. Every string is translatable and <code>languages/lagoon.pot</code> is included."
+  },
+  {
+   "q": "Does it check for updates?",
+   "a": "Yes, twice a day, because it is distributed outside the WordPress.org theme directory. It sends the theme, WordPress and PHP versions, the locale, whether the site is a multisite, and an identifier derived from the site’s address with the site’s own secret key, so it cannot be turned back into the address. No personal data and no site name. The <code>lagoon_check_for_updates</code> filter switches it off."
+  }
+ ],
+ "details": "<table style=\"width:100%;border-collapse:collapse;\"><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Requires</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 6.6 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">PHP</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">7.4 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Tested up to</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 7.1</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Licence</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">GNU General Public License v2 or later</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Patterns</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">13 to insert (9 sections, 4 page layouts), plus 14 for the header, footer, sidebar and templates</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Templates</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">14, plus 3 template parts</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Starter pages</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">5, built on activation, with a menu</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Styles</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">8 colour palettes × 5 type pairings</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Forms</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Freight quote, shipment question, contact and newsletter, no plugin needed</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Fonts</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Roboto Condensed and Archivo, self-hosted</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Icons</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Tabler Icons (MIT), drawn in the palette’s colours</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Form plugins</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Contact Form 7, WPForms, Gravity Forms, Fluent Forms, Forminator, Ninja Forms</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Build step</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">None — no npm, no SCSS</td></tr></table>",
+ "seo_title": "Lagoon – Free Logistics WordPress Theme - %%sitename%%",
+ "seo_description": "Lagoon is a free WordPress block theme for freight forwarders and logistics companies, with a freight quote form, services, counters, testimonials and eight colour palettes.",
+ "card": "lagoon-free-logistics-wordpress-theme.jpg"
+}
