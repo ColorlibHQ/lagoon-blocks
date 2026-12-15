@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, portfolio, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, rtl-language-support, sticky-post, theme-options
@@ -118,7 +118,7 @@ price of something the theme does on purpose.
 2. **Update URI in style.css.** This theme is distributed outside the
    WordPress.org directory and checks colorlib.com for its own updates. A theme
    inside the directory must not carry this header.
-3. **Photo credits naming Pixabay.** Every photograph ships under the Pexels
+3. **Photo credits naming Pixabay.** The original photos ship under the Pexels
    License, but the sea-freight photograph was uploaded to Pexels by its
    Pixabay account, and the credit below names that account. The Pexels
    License is not GPL-compatible; replace the photographs with your own and
@@ -169,7 +169,35 @@ Photographer, then the photograph's page.
 * client-3.webp — Joseph Eulo,
   https://www.pexels.com/photo/portrait-of-a-smiling-man-with-a-mustache-12311567/
 
+== Guided starter sites ==
+
+Choose Appearance > Starter Sites to preview 6 designs. Pick a four-page site
+or one scrolling page. Edit your title, logo, main action, cards, palette and
+type before applying. A link to an external service is optional.
+
+International freight, Moving company, Courier service, Warehousing, Trucking company, Supply chain management.
+
+Edit the service headings to change the quote choices. The separate shipment form emails your team for updates. No live tracking connection is required.
+
+Apply publishes new pages and changes the homepage, navigation, global styles
+and template parts. Keep existing pages or use Undo before editing the new
+content. Edit pages in Pages and template parts in Appearance > Editor.
+Replace sample copy, imagery, dates and prices before launch. Setup is
+optional. Updating the theme does not apply a starter.
+
+Additional image credits
+property-flat.webp property-terrace.webp — Colorlib, Unapp theme, GPL v2 or later. Fictional demonstration scenes created with OpenAI image generation.
+* sector-2.webp — Korie Jenkins,
+  https://www.pexels.com/photo/city-at-night-9501147/ (Pexels License, https://www.pexels.com/license/)
+* sector-4.webp — Willians Huerta,
+  https://www.pexels.com/photo/industrial-warehouse-with-forklift-and-shelving-36398150/ (Pexels License, https://www.pexels.com/license/)
+* counters.webp — Pixabay (Pexels account),
+  https://www.pexels.com/photo/low-angle-view-of-slightly-opened-door-structure-221047/ (Pexels License, https://www.pexels.com/license/)
+
 == Changelog ==
+
+= 1.1.0 =
+* Add 6 optional native block starters with personalized previews, full and one-page layouts and guarded Undo. Tested on WordPress 7.2.
 
 = 1.0.0 =
 * Initial release.
